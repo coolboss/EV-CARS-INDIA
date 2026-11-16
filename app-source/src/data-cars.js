@@ -155,7 +155,7 @@ var PICKS = [
 
 /* Upcoming launches (dates are tentative) */
 var UPCOMING = [
- ['Denza D9 MPV and Z9 GT (BYD luxury brand)','13 Nov 2026','₹80 L to ₹1.5 Cr'],
+ ['Denza D9 MPV and Z9 GT (BYD luxury brand)','Launched 13 Nov 2026, bookings open. Not in the car list yet: battery size not published','₹90 L (D9) and ₹1.57 Cr (Z9 GT), launch prices'],
  ['VinFast VF3','Late Nov 2026, no official date','₹7.5-12 L'],
  ['Mini Cooper SE','27 Nov 2026','₹55-65 L'],
  ['Honda 0 Alpha (India name not final)','Production model shown 2 Dec 2026. Sale date not announced','about ₹16-20 L'],
