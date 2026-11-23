@@ -57,7 +57,7 @@ const tails=MEAS.map(m=>m[3]).filter(Boolean); if(Math.min(...tails)<30||Math.ma
 const fast=MEAS.map(m=>m[2]); if(Math.min(...fast)!==16||Math.max(...fast)!==38) F('page text says 16-38 min for 20-80');
 console.log(`cars ${CARS.length}, measured ${MEAS.length}, report checks ${REPORT.length}`);
 /* crash-test table must agree with the per-car safety text */
-{ const map={'Mahindra XEV 9e':'xev9e','Tata Harrier EV':'harrier','Mahindra BE 6':'be6','Tata Punch EV (2026)':'punch','Maruti Suzuki e Vitara':'evitara','Tata Curvv EV':'curvv','Tata Nexon EV':'nexon'};
+{ const map={'Mahindra XEV 9e':'xev9e','Mahindra XEV 9S':'xev9s','Tata Harrier EV':'harrier','Mahindra BE 6':'be6','Tata Punch EV (2026)':'punch','Maruti Suzuki e Vitara':'evitara','Tata Curvv EV':'curvv','Tata Nexon EV':'nexon'};
   SAFETY.forEach(r=>{ const id=map[r[0]]; if(!id) return; const c=CARS.find(x=>x.id===id); if(!c) return F('SAFETY row has no car: '+r[0]); (r[1].match(/[\d.]+\/\d+/g)||[]).forEach(x=>{ if(c.ncap.indexOf(x)<0) F('SAFETY '+r[0]+' score '+x+' missing from car.ncap "'+c.ncap+'"'); }); if(!/5★/.test(c.ncap)) F('SAFETY says 5★ but car.ncap does not: '+id); });
   CARS.filter(c=>/5★ Bharat/.test(c.ncap)).forEach(c=>{ if(!Object.values(map).includes(c.id)) F('car has 5★ Bharat NCAP but no SAFETY row: '+c.id); });
   UPCOMING.forEach(u=>{ if(u.length!==3||u.some(x=>!x)) F('UPCOMING row malformed '+JSON.stringify(u)); }); }
