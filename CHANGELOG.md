@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-11-29: MG Cyberster price corrected to ₹82.50 lakh (standard Dual Motor) to ₹87.49 lakh (Couture Edition, 50 units); was ₹75-88 lakh.
+- 2026-11-29: UPCOMING list: added MG IM6 (MG Select), not launched as of 29 Nov 2026.
 - 2026-11-29: MINI Cooper SE (second generation) added to the car list: launched 27 Nov 2026 at ₹53.90 lakh (Paul Smith Edition ₹56.40 lakh), 54.2 kWh, 402 km WLTP claim. Removed from UPCOMING.
 - 2026-11-29: UPCOMING list: Honda 0 Alpha reworded (debut on 2 Dec 2026 is still ahead); VinFast VF3 marked not launched as of 29 Nov with no official date.
 - 2026-11-23: Kia Syros EV now has an independent range test (Autocar India, 16 Nov): 402 km overall (489 km city, 316 km highway) on the 51.4 kWh pack.
