@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-11-29: MINI Cooper SE (second generation) added to the car list: launched 27 Nov 2026 at ₹53.90 lakh (Paul Smith Edition ₹56.40 lakh), 54.2 kWh, 402 km WLTP claim. Removed from UPCOMING.
+- 2026-11-29: UPCOMING list: Honda 0 Alpha reworded (debut on 2 Dec 2026 is still ahead); VinFast VF3 marked not launched as of 29 Nov with no official date.
 - 2026-11-23: Kia Syros EV now has an independent range test (Autocar India, 16 Nov): 402 km overall (489 km city, 316 km highway) on the 51.4 kWh pack.
 - 2026-11-23: Mahindra XEV 9S got 5 stars in Bharat NCAP (adult 31.15/32, child 45/49); added to the safety table.
 - 2026-11-23: Hyundai Creta Electric: two 51.4 kWh versions rose by ₹40,000; top price now about ₹25.07 lakh.

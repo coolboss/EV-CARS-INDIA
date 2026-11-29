@@ -92,6 +92,7 @@ var CARS = [
 {id:'ex30',ur:[4.8,15,5],uu:'https://www.carwale.com/volvo-cars/ex30/',br:'Volvo',nm:'EX30',bat:69,bats:'69',p:[41.00,41.00],cl:480,re:403,rk:'T',body:'SUV',seats:5,dc:30,dce:1,ac:11,wr:'Not stated',ncap:'',conf:'m',note:'403 km from a CarWale road test.'},
 {id:'ix1',ur:[4.7,19,10],uu:'https://www.carwale.com/bmw-cars/ix1-lwb/',br:'BMW',nm:'iX1 LWB',bat:66.4,bats:'66.4',p:[52.70,54.70],cl:531,re:398,rk:'T',body:'SUV',seats:5,dc:30,ac:11,wr:'Not stated',ncap:'',conf:'m',note:'Wide dealer network. Price listed at ₹52.70 or ₹54.70 lakh by different sources.'},
 {id:'countryman',ur:[3.5,2,0],uu:'https://www.carwale.com/mini-cars/countryman-electric/',br:'MINI',nm:'Countryman Electric',bat:66.45,bats:'66.45',p:[54.90,66.90],cl:450,re:375,rk:'E',body:'SUV',seats:5,dc:30,dce:1,ac:11,wr:'Not stated',ncap:'',conf:'l',note:'Range is an estimate.'},
+{id:'cooperse',br:'MINI',nm:'Cooper SE',bat:54.2,bats:'54.2',p:[53.90,56.40],cl:402,re:null,rk:'',body:'Hatchback',seats:4,dc:30,ac:11,wr:'Not stated',ncap:'',conf:'m',note:'Second generation, launched 27 Nov 2026; imported, one fully loaded variant, deliveries from December. The higher price is the Paul Smith Edition. Range is the WLTP claim; no independent test yet. 10-80% in about 30 minutes is the maker figure at up to 95 kW. Launch reports give 11 kW AC charging; earlier reports said 7.4 kW.'},
 {id:'ex40',br:'Volvo',nm:'EX40',bat:69,bats:'69',p:[49.00,50.10],cl:592,re:null,rk:'',body:'SUV',seats:5,dc:30,dce:1,ac:11,wr:'Not stated',ncap:'',conf:'l',note:'Range depends on the variant, and no reliable test was found.'},
 {id:'ec40',ur:[5.0,19,7],uu:'https://www.carwale.com/volvo-cars/ec40/',br:'Volvo',nm:'EC40',bat:78,bats:'78',p:[59.00,59.00],cl:530,re:400,rk:'E',body:'SUV coupe',seats:5,dc:30,dce:1,ac:11,wr:'Not stated',ncap:'',conf:'l',note:'Range is an estimate.'},
 {id:'modely',ur:[4.4,42,16],uu:'https://www.carwale.com/tesla-cars/model-y/',src:'https://www.autocarindia.com/auto-features/tesla-model-y-rwd-real-world-range-tested-explained-440915',br:'Tesla',nm:'Model Y (RWD)',bat:60,bats:'60 usable (about 64 gross)',p:[50.89,59.89],cl:500,re:370,rs:[350,391],rk:'T',body:'SUV',seats:5,dc:27,meas:1,m:[23,30,250],ac:11,wr:'Not stated',ncap:'Top ratings from NHTSA and Euro NCAP',conf:'m',
@@ -157,9 +158,8 @@ var PICKS = [
 var UPCOMING = [
  ['Denza D9 MPV and Z9 GT (BYD luxury brand)','Launched 13 Nov 2026, bookings open. Not in the car list yet: battery size not published','₹90 L (D9) and ₹1.57 Cr (Z9 GT), launch prices'],
  ['Hyundai Neira (Kia Carens Clavis EV twin)','Shown in Indonesia on 20 Nov 2026. India sale expected in 2027, no date announced','₹12.5-23 L (site estimate, EV price not given)'],
- ['VinFast VF3','Late Nov 2026, no official date','₹7.5-12 L'],
- ['Mini Cooper SE','27 Nov 2026','₹55-65 L'],
- ['Honda 0 Alpha (India name not final)','Production model shown 2 Dec 2026. Sale date not announced','about ₹16-20 L'],
+ ['VinFast VF3','Not launched as of 29 Nov 2026; no official date','₹7.5-12 L'],
+ ['Honda 0 Alpha (India name not final)','Production model to be shown on 2 Dec 2026 (confirmed by Honda). Sales expected in 2027, no date announced','about ₹16-20 L'],
  ['Tata Safari EV','Was planned for the 2026 festive season. No date announced yet','₹22.5-30 L'],
  ['Mahindra Thar e','Sites disagree: 15 Nov 2026 or 2027. Not confirmed','₹22-30 L'],
  ['JSW Chery iCar V23 SUV','Sites disagree: 15 Nov 2026 or 2027. Not confirmed','under ₹20 L']
