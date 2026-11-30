@@ -1,5 +1,9 @@
 # Changelog
 
+- 2026-11-30: Tata Sierra EV got 5 stars in Bharat NCAP (adult 30.62/32, child 45/49; reported 18 Nov 2026, AWD version tested); added to the car card and the safety table.
+- 2026-11-30: UPCOMING list: Tata Safari EV now shown with a 25 Dec 2026 date listed by two sites (Tata has not confirmed it).
+- 2026-11-30: UPCOMING list: MG IM6 now listed for Jan 2028 by two sites; VinFast VF3 date sources differ (25 Nov 2026 passed, or Nov 2027); Mahindra Thar e and JSW Chery iCar V23 have no confirmed date (15 Nov listing has passed, no launch found).
+- 2026-11-30: Owner star ratings were NOT refreshed this week because CarWale pages could not be opened; old values and the 11 Nov read date are kept.
 - 2026-11-29: MG Cyberster price corrected to ₹82.50 lakh (standard Dual Motor) to ₹87.49 lakh (Couture Edition, 50 units); was ₹75-88 lakh.
 - 2026-11-29: UPCOMING list: added MG IM6 (MG Select), not launched as of 29 Nov 2026.
 - 2026-11-29: MINI Cooper SE (second generation) added to the car list: launched 27 Nov 2026 at ₹53.90 lakh (Paul Smith Edition ₹56.40 lakh), 54.2 kWh, 402 km WLTP claim. Removed from UPCOMING.
