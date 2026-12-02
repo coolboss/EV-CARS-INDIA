@@ -47,6 +47,8 @@ var CARS = [
  note:'Same battery as the Creta but 364 km tested, against the Creta’s 432 km. Pick it for space, not range.'},
 {id:'windsorpro',br:'MG',nm:'Windsor EV Pro',bat:52.9,bats:'52.9',p:[18.05,19.15],cl:449,re:390,rk:'E',body:'Crossover',seats:5,dc:45,dce:1,ac:7.4,wr:'Lifetime for first owner',ncap:'No Bharat NCAP score found',conf:'m',
  note:'Roomiest car under ₹20 lakh. A 20,000 km owner report on Team-BHP praises reliability and space but criticises suspension, AC and road noise.'},
+{id:'alpha',br:'Honda',nm:'Alpha',bat:51.3,bats:'51.3',p:[18.99,20.99],cl:502,re:360,rk:'E',body:'SUV',seats:5,dc:32,ac:11,wr:'10 yr battery replacement (transferable), 3 yr vehicle, 5 yr motor',ncap:'',conf:'m',
+ note:'Honda’s first electric car made in India. Launched 2 Dec 2026 with Core ₹18.99 L, Pro ₹19.99 L and Ultra ₹20.99 L (introductory prices). Deliveries start in January 2027. Not independently tested yet: the real range is our estimate (about 72% of the 502 km claim). The 32 minutes is the maker figure for 15-80% on a 90 kW charger. A 3.3 kW portable charger comes in the box; 7.4 or 11 kW wall chargers are extra. A battery rental price of ₹10.89 L (₹3.89 per km) was announced, but the minimum km and loan terms were not published in the reports we read, so it is not in the rental calculator. Honda also announced a buyback of up to 70%.'},
 {id:'zs',ur:[4.2,72,32],uu:'https://www.carwale.com/mg-cars/zs-ev/',src:'https://www.autocarindia.com/auto-features/every-mass-market-ev-real-world-range-tested-434105',br:'MG',nm:'ZS EV',bat:50.3,bats:'50.3',p:[17.99,20.75],cl:461,re:339,rk:'T',body:'SUV',seats:5,dc:50,dce:1,ac:7.4,wr:'8 yr / 1.5 lakh km',ncap:'',conf:'h',
  baas:{type:'A',own:17.99,price:13.00,perKm:4.5,minKm:1500,variant:'ZS EV'},
  note:'AC charging takes about 9 hours. A fine car, though newer rivals test further.'},
@@ -160,7 +162,6 @@ var UPCOMING = [
  ['Hyundai Neira (Kia Carens Clavis EV twin)','Shown in Indonesia on 20 Nov 2026. India sale expected in 2027, no date announced','₹12.5-23 L (site estimate, EV price not given)'],
  ['MG IM6 (MG Select)','Was expected around Oct 2026; not launched as of 30 Nov 2026. Two sites now list Jan 2028','about ₹60 L (site estimate)'],
  ['VinFast VF3','Not launched as of 30 Nov 2026; no official date. Sites differ: 25 Nov 2026 (passed) or Nov 2027','₹7.5-12 L'],
- ['Honda 0 Alpha (India name not final)','Production model to be shown on 2 Dec 2026 (confirmed by Honda). Sales expected in 2027, no date announced','about ₹16-20 L'],
  ['Tata Safari EV','Was planned for the 2026 festive season. Two listing sites say 25 Dec 2026; Tata has not confirmed a date','₹22.5-30 L'],
  ['Mahindra Thar e','One site listed 15 Nov 2026 (passed), another says not revealed. Not launched as far as found; no date confirmed','₹22-30 L'],
  ['JSW Chery iCar V23 SUV','One site listed 15 Nov 2026 (passed), another says not revealed. Not launched as far as found; no date confirmed','under ₹20 L']

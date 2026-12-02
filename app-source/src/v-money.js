@@ -46,6 +46,7 @@ function viewMoney(){
   '<div class="tbl"><table><thead><tr><th>Maker</th><th>What was announced</th></tr></thead><tbody>'+[
    ['Maruti Suzuki','Up to 60% of the price after 3 years or 45,000 km. About 50% after 4 years or 60,000 km.'],
    ['MG (Value Promise)','Between 40% and 60% buyback, depending on the plan and when you sell.'],
+   ['Honda','Up to 70% buyback announced for the Alpha (launched 2 Dec 2026). The terms were not published in the reports we read. Ask the dealer for them in writing.'],
    ['Hyundai','A buyback plan was launched in August 2026. Ask the dealer for the written terms.'],
    ['Tata, Mahindra','Battery rental or loan plans for personal use. No fixed resale guarantee found.']
   ].map(function(r){return '<tr><td><b>'+r[0]+'</b></td><td>'+r[1]+'</td></tr>';}).join('')+'</tbody></table></div></section>'+

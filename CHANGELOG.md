@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-02: Honda Alpha launched in India on 2 Dec 2026 (Core ₹18.99 L, Pro ₹19.99 L, Ultra ₹20.99 L; 51.3 kWh LFP, 502 km claimed, 90 kW DC; deliveries from Jan 2027). Added to the car list (real range is an estimate), removed from the coming-soon list, added the announced 70% buyback to the Money tab. Battery rental price (₹10.89 L, ₹3.89 per km) is in the car note only because the loan terms were not published.
 - 2026-11-30: Tata Sierra EV got 5 stars in Bharat NCAP (adult 30.62/32, child 45/49; reported 18 Nov 2026, AWD version tested); added to the car card and the safety table.
 - 2026-11-30: UPCOMING list: Tata Safari EV now shown with a 25 Dec 2026 date listed by two sites (Tata has not confirmed it).
 - 2026-11-30: UPCOMING list: MG IM6 now listed for Jan 2028 by two sites; VinFast VF3 date sources differ (25 Nov 2026 passed, or Nov 2027); Mahindra Thar e and JSW Chery iCar V23 have no confirmed date (15 Nov listing has passed, no launch found).
