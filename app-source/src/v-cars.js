@@ -84,9 +84,9 @@ function viewCars(){
   return ''+
   '<div class="intro"><div><div class="kicker">'+CARS.length+' electric cars on sale · prices checked 10 Nov 2026</div><h1>Which electric car?</h1></div>'+
   '<p class="lead">One merged list built from a research report, two reader guides and an independent range-test review. Cars are grouped by battery size and price, with one clear pick in each group. Prices change often, so confirm with a dealer.</p></div>'+
-  '<div class="jump">'+[['cars-fast','Fast charging'],['cars-map','Price map'],['cars-picks','Best in each group'],['cars-find','Find my car'],['cars-all','All cars'],['cars-own','Owner ratings'],['cars-cmp','Compare'],['cars-warn','Watch out']].map(function(j){return '<button class="chip" data-jump="'+j[0]+'">'+j[1]+'</button>';}).join('')+'</div>'+
+  '<div class="jump">'+[['cars-map','Price map'],['cars-fast','Fast charging'],['cars-picks','Best in each group'],['cars-find','Find my car'],['cars-all','All cars'],['cars-own','Owner ratings'],['cars-cmp','Compare'],['cars-warn','Watch out']].map(function(j){return '<button class="chip" data-jump="'+j[0]+'">'+j[1]+'</button>';}).join('')+'</div>'+
 
-  fastGlance()+trendSection()+
+  trendSection()+fastGlance()+
   '<section class="sec" id="cars-picks">'+secHead('','Best in each group','My pick for every budget','Where the sources disagreed, the card says so. Tested range and safety counted for more than the brochure.')+'<div class="grid w3">'+picks+'</div>'+
   note('info','Why the Ioniq 5 and not the Model Y','<p>In independent tests the Hyundai Ioniq 5 went 501 km and the Tesla Model Y RWD went 370 km. The Ioniq 5 also charged 20-80% faster (16 min against 23 min on the chargers tested). The Model Y is still a good option for metro owners who value Tesla’s own charging network.</p>')+'</section>'+
 
