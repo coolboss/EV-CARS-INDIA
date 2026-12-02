@@ -32,6 +32,8 @@ CARS.forEach(c=>{ if(!c.ur) return; const [r,n,rv]=c.ur;
   if(!/^https:\/\/www\.carwale\.com\//.test(c.uu||'')) F(c.id+' ur without CarWale url'); if(n>=10&&rv>n) W(c.id+' more reviews than ratings');
   if(Math.round(r*10)!==r*10) F(c.id+' ur rating not 1 decimal'); });
 console.log('owner ratings on',CARS.filter(c=>c.ur).length,'cars');
+CARS.forEach(c=>{ if(c.pw==null) return; if(!(c.pw>=20&&c.pw<=1100)) F(c.id+' pw out of range '+c.pw); if(!c.pwn) F(c.id+' pw without version note'); });
+console.log('motor power on',CARS.filter(c=>c.pw).length,'cars; plotted on the map',CARS.filter(c=>c.pw&&c.re).length);
 PICKS.forEach(p=>{ [p.id,p.id2].filter(Boolean).concat(p.alt.map(a=>a[0])).forEach(i=>{ if(!L.carById(i)) F('pick id '+i); }); const c=L.carById(p.id); if(c&&(c.p[0]>0)){ /* band sanity */ } });
 EDGES.forEach(e=>{ if(!NODES[e[0]]||!NODES[e[1]]) F('edge '+e); });
 Object.entries(NODES).forEach(([k,n])=>{ if(!(n.la>6&&n.la<37&&n.lo>67&&n.lo<98)) F('node outside India '+k); });

@@ -1,8 +1,8 @@
 import os,re,sys
 d=os.path.dirname(os.path.abspath(__file__)); r=lambda f:open(os.path.join(d,'src',f),encoding='utf-8').read()
-FILES=['data-cars.js','data-map.js','data-india.js','logic.js','ui.js','v-learn.js','v-cars.js','v-charging.js','v-map.js','v-money.js','v-buy.js']
+FILES=['data-cars.js','data-map.js','data-india.js','logic.js','ui.js','v-learn.js','v-cars.js','v-trend.js','v-charging.js','v-map.js','v-money.js','v-buy.js']
 TITLE='EV Raasta | Electric cars in India, explained'
-DESC='A plain-language guide for first-time EV buyers in India: battery basics, 70 cars with tested range, chargers and charging times, a live charger map, a highway trip planner, tax and battery-rental maths, and buying checklists.'
+DESC='A plain-language guide for first-time EV buyers in India: battery basics, 70+ cars with tested range, chargers and charging times, a live charger map, a highway trip planner, tax and battery-rental maths, and buying checklists.'
 FAV="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A6B4B'/%3E%3Cpath d='M36 8 18 36h12l-3 20 19-30H34z' fill='%23F2B705'/%3E%3C/svg%3E"
 CSP="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src data:; frame-src https://maps.google.com https://www.google.com; base-uri 'none'; form-action 'none'"
 def js(live):

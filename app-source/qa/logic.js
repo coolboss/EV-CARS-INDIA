@@ -67,4 +67,7 @@ for(const b of [8,12,20,30,60,300,1000]) for(const seats of [4,6]) for(const d o
 {const d=L.mapXY(NODES.delhi.la,NODES.delhi.lo),c=L.mapXY(NODES.chennai.la,NODES.chennai.lo),m=L.mapXY(NODES.mumbai.la,NODES.mumbai.lo),k=L.mapXY(NODES.kolkata.la,NODES.kolkata.lo); ok(d[1]<m[1]&&m[1]<c[1],'north-south order'); ok(m[0]<d[0]&&d[0]<k[0],'west-east order');}
 // batClass / priceBand
 ok(L.batClass(30)==='S'&&L.batClass(30.1)==='M'&&L.batClass(100)==='P'&&L.batClass(100.1)==='F','batClass edges'); ok(L.priceBand(9.99)==='b1'&&L.priceBand(10)==='b2'&&L.priceBand(100)==='b6','priceBand edges');
+// linear fit used by the price / power / mileage map
+{const f=L.linfit([1,2,3,4],[3,5,7,9]); ok(Math.abs(f.slope-2)<1e-9&&Math.abs(f.intercept-1)<1e-9&&Math.abs(f.r2-1)<1e-9,'linfit exact line');
+ const g=L.linfit([1,2,3,4],[5,5,5,5]); ok(g.slope===0&&g.r2===0,'linfit flat line'); const h=L.linfit([2,2,2],[1,2,3]); ok(h.slope===0&&h.r2===0,'linfit no x spread');}
 console.log(`LOGIC QA: ${n} checks, ${fails} fail`); process.exit(fails?1:0);

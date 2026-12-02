@@ -185,6 +185,12 @@ function fastInfo(c){
   return {has:true,tier:t,label:'Fast charging: about '+c.dc+' min for 10-80%',short:'about '+c.dc+' min',tierLabel:{quick:'Quick (30 min or less)',mid:'Moderate (31 to 45 min)',slow:'Slower (over 45 min)'}[t]};
 }
 /* Owner star ratings (CarWale). adj pulls a rating with few votes toward the middle (prior 4.3 worth 20 votes) so 5.0 from 2 votes never beats 4.7 from 380 */
+/* Least-squares line y = intercept + slope*x, with r2 (share of the spread in y that the line explains) */
+function linfit(xs,ys){
+  var n=xs.length, mx=0, my=0, i; for(i=0;i<n;i++){ mx+=xs[i]; my+=ys[i]; } mx/=n; my/=n;
+  var sxx=0, sxy=0, syy=0; for(i=0;i<n;i++){ sxx+=(xs[i]-mx)*(xs[i]-mx); sxy+=(xs[i]-mx)*(ys[i]-my); syy+=(ys[i]-my)*(ys[i]-my); }
+  var slope=sxx?sxy/sxx:0; return {slope:slope,intercept:my-slope*mx,r2:(sxx&&syy)?(sxy*sxy)/(sxx*syy):0};
+}
 var OWN_PRIOR=4.3, OWN_M=20;
 function ownerInfo(c){
   if(!c.ur) return null;
@@ -192,4 +198,4 @@ function ownerInfo(c){
   return {r:r,n:n,reviews:c.ur[2],lvl:lvl,lvlLabel:{many:'Many ratings',some:'Some ratings',few:'Few ratings',toofew:'Too few to judge'}[lvl],adj:(n*r+OWN_M*OWN_PRIOR)/(n+OWN_M),url:c.uu};
 }
 function stars(r){return '<span class="stars" aria-hidden="true" style="--p:'+Math.round(r/5*100)+'%">★★★★★</span>';}
-if (typeof module!=='undefined') module.exports={ownerInfo:ownerInfo,stars:stars,fastInfo:fastInfo,kmhAdded:kmhAdded,LOSS:LOSS,KPK:KPK,dcPowers:dcPowers,TAIL:TAIL,costPerKm:costPerKm,dcMinutes:dcMinutes,acHours:acHours,emiRate:emiRate,loanBalance:loanBalance,baasCompare:baasCompare,runningCost:runningCost,mapXY:mapXY,shortestPath:shortestPath,pointAlong:pointAlong,tripPlan:tripPlan,scoreCar:scoreCar,fmtLakh:fmtLakh,fmtRs:fmtRs,fmtDur:fmtDur,batClass:batClass,priceBand:priceBand,carById:carById,haversine:haversine};
+if (typeof module!=='undefined') module.exports={linfit:linfit,ownerInfo:ownerInfo,stars:stars,fastInfo:fastInfo,kmhAdded:kmhAdded,LOSS:LOSS,KPK:KPK,dcPowers:dcPowers,TAIL:TAIL,costPerKm:costPerKm,dcMinutes:dcMinutes,acHours:acHours,emiRate:emiRate,loanBalance:loanBalance,baasCompare:baasCompare,runningCost:runningCost,mapXY:mapXY,shortestPath:shortestPath,pointAlong:pointAlong,tripPlan:tripPlan,scoreCar:scoreCar,fmtLakh:fmtLakh,fmtRs:fmtRs,fmtDur:fmtDur,batClass:batClass,priceBand:priceBand,carById:carById,haversine:haversine};
