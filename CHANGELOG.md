@@ -1,5 +1,8 @@
 # Changelog
 
+- 2026-12-07: Tata Sierra EV starting price rose by ₹10,000 to ₹18.89 lakh (effective 1 Dec 2026, reported by News24 on 3 Dec; higher versions are said to be revised too but no figures were given, so they are unchanged).
+- 2026-12-07: Owner star ratings were NOT refreshed this week because CarWale pages could not be opened; old values and the 11 Nov read date are kept.
+- 2026-12-07: Not changed (no firm figures): Mahindra says prices rise up to 3.5% from 1 Jan 2027 (no per-model list yet); Tata's 1 Dec rise averages 0.5% (no per-model list). Mahindra XEV 9e special edition is listed for 8 Dec, not launched yet. JSW Combat (launched 3 Dec) is a plug-in hybrid, so not added.
 - 2026-12-02: Cars tab: new "Price, power and mileage in one map" (quadrant chart with trend line, three views, tap a dot). Motor power added for 57 cars (CarWale spec pages, Autocar India); 54 cars have the power and real range needed to appear on the map.
 - 2026-12-02: Honda Alpha launched in India on 2 Dec 2026 (Core ₹18.99 L, Pro ₹19.99 L, Ultra ₹20.99 L; 51.3 kWh LFP, 502 km claimed, 90 kW DC; deliveries from Jan 2027). Added to the car list (real range is an estimate), removed from the coming-soon list, added the announced 70% buyback to the Money tab. Battery rental price (₹10.89 L, ₹3.89 per km) is in the car note only because the loan terms were not published.
 - 2026-11-30: Tata Sierra EV got 5 stars in Bharat NCAP (adult 30.62/32, child 45/49; reported 18 Nov 2026, AWD version tested); added to the car card and the safety table.
