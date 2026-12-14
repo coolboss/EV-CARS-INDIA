@@ -1,5 +1,8 @@
 # Changelog
 
+- 2026-12-14: Tata Curvv EV prices rose by ₹10,000 on all three versions: now ₹17.29 lakh to ₹19.79 lakh (News24, 7 Dec 2026; part of Tata's 1 Dec rise, no exact effective date given). Rental (BaaS) prices were not reported, so they are unchanged.
+- 2026-12-14: Owner star ratings were NOT refreshed this week because CarWale pages could not be opened; old values and the 11 Nov read date are kept.
+- 2026-12-14: Checked, no change needed: no new EV launches or launch-date changes found since 7 Dec; no new Bharat NCAP or Autocar India range test found in the last 7 days; Odisha EV policy runs to 31 Dec 2026 (reported 5 Oct, no newer news); no new state road-tax changes; no DC charging changes.
 - 2026-12-07: Tata Sierra EV starting price rose by ₹10,000 to ₹18.89 lakh (effective 1 Dec 2026, reported by News24 on 3 Dec; higher versions are said to be revised too but no figures were given, so they are unchanged).
 - 2026-12-07: Owner star ratings were NOT refreshed this week because CarWale pages could not be opened; old values and the 11 Nov read date are kept.
 - 2026-12-07: Not changed (no firm figures): Mahindra says prices rise up to 3.5% from 1 Jan 2027 (no per-model list yet); Tata's 1 Dec rise averages 0.5% (no per-model list). Mahindra XEV 9e special edition is listed for 8 Dec, not launched yet. JSW Combat (launched 3 Dec) is a plug-in hybrid, so not added.
